@@ -1,0 +1,3 @@
+_s224inlpP_irrel inlpP_irrel dinov2_b put_the_bowl_on_the_stove 10 0
+_s224rand_eef rand_eef clip_b16 put_the_bowl_on_the_plate 10 0
+_s224inlp_target inlp_target r3m_50 put_the_bowl_on_top_of_the_cabinet 10 0
