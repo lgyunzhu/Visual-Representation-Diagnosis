@@ -33,3 +33,17 @@ python extract_features.py dinov2_b,clip_b16
 python train_bc.py <encoder> <task> <n_demos> <n_eval_episodes> [seed]
 python run_sweep.py <per_gpu> <gpus> "<encoders>:<tasks|all>:<n_demos>:<seeds>"
 ```
+
+## Diagnostic extensions (Yunzhu Deng)
+
+Three self-contained parts that ask *why* policies ignore features the task needs. They do not depend on the
+root-level code and have their own environment, configs and decision logs.
+
+| Folder | What it is |
+|---|---|
+| `phase0/` | Phase 0: ground-truth extraction, feature cache, policy, probes, projection, oracle, rollout evaluation; DINOv2 and R3M pilot |
+| `exp2/` | EXP2: which inputs make a policy follow a moved object (state-based policies) |
+| `exp1/` | EXP1: what makes counterfactual augmentation work (frozen DINOv2 + MLP), with controls for re-rendering, noise, wrong labels and retargeted demos |
+
+Setup: see `phase0/requirements.txt` (versions differ from the root `requirements.txt`, e.g. `transformers`).
+Findings, naming notes and limitations: see `EXTENSIONS.md`. Each part is documented in one `README.md`.
