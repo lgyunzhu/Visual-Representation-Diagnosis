@@ -1,0 +1,72 @@
+{
+  "open_the_middle_drawer_of_the_cabinet": {
+    "task_id": 0,
+    "target": "wooden_cabinet_1_cabinet_middle",
+    "kind": "body",
+    "ambiguous": true,
+    "note": "articulated target: position of the middle-drawer body (moves when the drawer opens); its joint is also in `articulated`"
+  },
+  "put_the_bowl_on_the_stove": {
+    "task_id": 1,
+    "target": "akita_black_bowl_1",
+    "kind": "object",
+    "ambiguous": false,
+    "note": ""
+  },
+  "put_the_wine_bottle_on_top_of_the_cabinet": {
+    "task_id": 2,
+    "target": "wine_bottle_1",
+    "kind": "object",
+    "ambiguous": false,
+    "note": ""
+  },
+  "open_the_top_drawer_and_put_the_bowl_inside": {
+    "task_id": 3,
+    "target": "akita_black_bowl_1",
+    "kind": "object",
+    "ambiguous": true,
+    "note": "two-stage task; the manipulated object of the final goal (bowl) is used; the top drawer is covered by `articulated`"
+  },
+  "put_the_bowl_on_top_of_the_cabinet": {
+    "task_id": 4,
+    "target": "akita_black_bowl_1",
+    "kind": "object",
+    "ambiguous": false,
+    "note": ""
+  },
+  "push_the_plate_to_the_front_of_the_stove": {
+    "task_id": 5,
+    "target": "plate_1",
+    "kind": "object",
+    "ambiguous": false,
+    "note": ""
+  },
+  "put_the_cream_cheese_in_the_bowl": {
+    "task_id": 6,
+    "target": "cream_cheese_1",
+    "kind": "object",
+    "ambiguous": false,
+    "note": ""
+  },
+  "turn_on_the_stove": {
+    "task_id": 7,
+    "target": "flat_stove_1_button",
+    "kind": "body",
+    "ambiguous": true,
+    "note": "articulated target: stove knob body position (essentially static within an episode); the knob angle is in `articulated`"
+  },
+  "put_the_bowl_on_the_plate": {
+    "task_id": 8,
+    "target": "akita_black_bowl_1",
+    "kind": "object",
+    "ambiguous": false,
+    "note": ""
+  },
+  "put_the_wine_bottle_on_the_rack": {
+    "task_id": 9,
+    "target": "wine_bottle_1",
+    "kind": "object",
+    "ambiguous": false,
+    "note": ""
+  }
+}

@@ -1,0 +1,7 @@
+nd_core|--out variants --runs E2wrong_s0,E2wrong_s1,E2wrong_s2,E1noise_s0,E1noise_s1,E1noise_s2,E5rt_s0,E5rt_s1,E5rt_s2,E5ctrl_s0,E5ctrl_s1,E5ctrl_s2 --conds nd6 --inits 0-6
+nd_e3|--out variants --runs E3app_s0,E3app_s1,E3app_s2,E3holdout_s0,E3holdout_s1,E3holdout_s2 --conds nd6 --inits 0-6
+holdout|--out holdout --runs R_s0,R_s1,R_s2,A10_s0,A10_s1,A10_s2,E3holdout_s0,E3holdout_s1,E3holdout_s2,E3app_s0,E3app_s1,E3app_s2 --conds un6@bowl+plate,un6@cheese+bottle --inits 0-9
+dose_main|--out dose_main --runs A2_s0,A2_s1,A2_s2,A6_s0,A6_s1,A6_s2 --conds std,un6,nd6 --inits 0-9
+erase|--out erase --runs B0_s0,B0_s1,B0_s2,A10_s0,A10_s1,A10_s2,E5rt_s0,E5rt_s1,E5rt_s2 --conds std --inits 0-9 --erase bowl,cheese,bottle,plate,rand1,rand2
+dose_extra|--out dose_extra --runs B0_s0,B0_s1,B0_s2,R_s0,R_s1,R_s2,A2_s0,A2_s1,A2_s2,A6_s0,A6_s1,A6_s2,A10_s0,A10_s1,A10_s2 --conds un3,un10,un15 --inits 0-4
+variants_rest|--out variants --runs E1noise_s0,E1noise_s1,E1noise_s2,E2wrong_s0,E2wrong_s1,E2wrong_s2,E3app_s0,E3app_s1,E3app_s2,E3holdout_s0,E3holdout_s1,E3holdout_s2,E5rt_s0,E5rt_s1,E5rt_s2,E5ctrl_s0,E5ctrl_s1,E5ctrl_s2 --conds std,un6

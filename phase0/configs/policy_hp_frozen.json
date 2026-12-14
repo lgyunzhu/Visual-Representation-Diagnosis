@@ -1,0 +1,12 @@
+{
+  "lr": 0.001,
+  "batch": 64,
+  "wd": 0.01,
+  "steps": 20000,
+  "dropout": 0.1,
+  "K": 8,
+  "exec_steps": 4,
+  "warmup": 500,
+  "loss": "l1",
+  "grad_clip": 1.0
+}

@@ -1,0 +1,60 @@
+{
+  "EE_TOL": 0.002,
+  "JOINT_TOL": 0.002,
+  "IMG_TOL": 5.0,
+  "n_img_frames": 5,
+  "n_replay": 3,
+  "seed": 0,
+  "task_target": {
+    "open_the_middle_drawer_of_the_cabinet": [
+      "wooden_cabinet_1_cabinet_middle",
+      "body",
+      true
+    ],
+    "put_the_bowl_on_the_stove": [
+      "akita_black_bowl_1",
+      "object",
+      false
+    ],
+    "put_the_wine_bottle_on_top_of_the_cabinet": [
+      "wine_bottle_1",
+      "object",
+      false
+    ],
+    "open_the_top_drawer_and_put_the_bowl_inside": [
+      "akita_black_bowl_1",
+      "object",
+      true
+    ],
+    "put_the_bowl_on_top_of_the_cabinet": [
+      "akita_black_bowl_1",
+      "object",
+      false
+    ],
+    "push_the_plate_to_the_front_of_the_stove": [
+      "plate_1",
+      "object",
+      false
+    ],
+    "put_the_cream_cheese_in_the_bowl": [
+      "cream_cheese_1",
+      "object",
+      false
+    ],
+    "turn_on_the_stove": [
+      "flat_stove_1_button",
+      "body",
+      true
+    ],
+    "put_the_bowl_on_the_plate": [
+      "akita_black_bowl_1",
+      "object",
+      false
+    ],
+    "put_the_wine_bottle_on_the_rack": [
+      "wine_bottle_1",
+      "object",
+      false
+    ]
+  }
+}
