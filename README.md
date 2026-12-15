@@ -24,6 +24,7 @@ navigation).
                      state-based input study (exp2/)
 ```
 
+## Diagnostic extensions
 | Folder | Report | Author | Docs |
 |---|---|---|---|
 | [`encoder_study/`](encoder_study/) | pilot (Table 2), single-task erasure tests, LIBERO-Plus | Yiduo Liu | [`encoder_study/README.md`](encoder_study/README.md) |
