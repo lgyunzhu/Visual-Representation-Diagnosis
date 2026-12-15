@@ -34,7 +34,7 @@ python train_bc.py <encoder> <task> <n_demos> <n_eval_episodes> [seed]
 python run_sweep.py <per_gpu> <gpus> "<encoders>:<tasks|all>:<n_demos>:<seeds>"
 ```
 
-## Diagnostic extensions (Yunzhu Deng)
+## Diagnostic extensions
 
 Three self-contained parts that ask *why* policies ignore features the task needs. They do not depend on the
 root-level code and have their own environment, configs and decision logs.
