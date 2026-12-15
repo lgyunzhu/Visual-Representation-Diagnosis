@@ -1,5 +1,5 @@
 # Python 3.10. Versions are the ones used for every reported run (cluster conda env, CUDA 12.1).
-# PyTorch with CUDA 12.1 (run from the repo root):  pip install -r phase0/requirements.txt --extra-index-url https://download.pytorch.org/whl/cu121
+# PyTorch with CUDA 12.1 (run from diagnostics/):  pip install -r phase0/requirements.txt --extra-index-url https://download.pytorch.org/whl/cu121
 torch==2.4.1
 torchvision==0.19.1
 numpy==1.26.4

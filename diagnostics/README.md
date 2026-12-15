@@ -1,6 +1,6 @@
 # Diagnostic extensions: Phase 0, EXP1 and EXP2 (Yunzhu Deng)
 
-Part of the EECS 442 project *What Should a Visual Representation Encode for Robot Learning?* (see the main [README](README.md)).
+Part of the EECS 442 project *What Should a Visual Representation Encode for Robot Learning?* (see the top-level [README](../README.md)).
 This document covers the code in [`phase0/`](phase0/), [`exp1/`](exp1/) and [`exp2/`](exp2/).
 
 A robot policy does not see raw pixels. A frozen pretrained encoder turns each camera image into a feature
@@ -21,8 +21,8 @@ from `z`), wrongly used, or correctly ignored. Benchmark: LIBERO-Goal (10 tasks,
 ## Layout
 
 ```
-.
-├── EXTENSIONS.md           this document
+diagnostics/
+├── README.md               this document
 ├── phase0/                 Phase 0: shared pipeline + go/no-go pilot
 │   ├── env.sh              environment for every shell / job (sourced by all three parts)
 │   ├── requirements.txt    Python dependencies of phase0 / EXP1 / EXP2

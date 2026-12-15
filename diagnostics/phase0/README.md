@@ -1,6 +1,6 @@
 # Phase 0: infrastructure and pilot
 
-Part of the diagnostic extensions (see [`EXTENSIONS.md`](../EXTENSIONS.md)). Phase 0 builds the shared pipeline that
+Part of the diagnostic extensions (see [`diagnostics/README.md`](../README.md)). Phase 0 builds the shared pipeline that
 EXP1 and EXP2 reuse: data inspection and alignment, ground-truth (GT) state extraction, frozen-encoder wrappers and a
 feature cache, a visual and an oracle policy, attention-pooled probes and linear projection (erasure), parallel rollout
 evaluation, and a go / no-go pilot with DINOv2 and R3M. Benchmark: LIBERO-Goal (10 tasks in one shared scene, 50
