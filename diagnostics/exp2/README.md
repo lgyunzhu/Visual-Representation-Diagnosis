@@ -1,6 +1,6 @@
 # EXP2: which inputs make a policy follow a moved object?
 
-Part of the diagnostic extensions (see [`EXTENSIONS.md`](../EXTENSIONS.md)). Benchmark: LIBERO-Goal (10 tasks, 50 demos
+Part of the diagnostic extensions (see [`diagnostics/README.md`](../README.md)). Benchmark: LIBERO-Goal (10 tasks, 50 demos
 per task). Policies get the **true simulator state**, not images, so the question is only about the *inputs*: when the
 object a task needs is moved at test time, which input sets let a policy follow it, and which let it replay memorized
 trajectories instead?
