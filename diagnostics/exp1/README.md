@@ -1,6 +1,6 @@
 # EXP1: what makes counterfactual augmentation work?
 
-Part of the diagnostic extensions (see [`EXTENSIONS.md`](../EXTENSIONS.md)). Counterfactual augmentation (move
+Part of the diagnostic extensions (see [`diagnostics/README.md`](../README.md)). Counterfactual augmentation (move
 task-irrelevant objects in the demonstrations, re-render, keep the actions) improves a frozen-encoder policy. This
 experiment takes the gain apart:
 
